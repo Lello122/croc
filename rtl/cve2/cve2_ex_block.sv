@@ -22,6 +22,8 @@ module cve2_ex_block #(
   input  logic [31:0]           alu_operand_b_i,
   input  logic                  alu_instr_first_cycle_i,
 
+  output logic                  ex_rns_error_o,
+
   // Multiplier/Divider
   input  cve2_pkg::md_op_e      multdiv_operator_i,
   input  logic                  mult_en_i,             // dynamic enable signal, for FSM control
@@ -110,7 +112,8 @@ module cve2_ex_block #(
     .adder_result_ext_o (alu_adder_result_ext),
     .result_o           (alu_result),
     .comparison_result_o(alu_cmp_result),
-    .is_equal_result_o  (alu_is_equal_result)
+    .is_equal_result_o  (alu_is_equal_result),
+    .rns_error_o          (ex_rns_error_o)
   );
 
   ////////////////

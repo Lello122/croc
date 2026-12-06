@@ -30,7 +30,9 @@ module cve2_alu #(
 
   output logic [31:0]       result_o,
   output logic              comparison_result_o,
-  output logic              is_equal_result_o
+  output logic              is_equal_result_o,
+
+  output logic              rns_error_o
 );
   import cve2_pkg::*;
 
@@ -108,6 +110,17 @@ module cve2_alu #(
   assign adder_result       = adder_result_ext_o[32:1];
 
   assign adder_result_o     = adder_result;
+
+  //Implementazione dell'RNS checker all'interno dell'ALU
+  //logic rns_error;
+
+cve2_rns_checker i_cve2_rns_checker (
+    .alu_a_i       (adder_in_a),
+    .alu_b_i       (adder_in_b),
+    .alu_res_i     (adder_result_o),
+    .alu_res_ext_i (adder_result_ext_o),
+    .error_o       (rns_error_o)
+);
 
   ////////////////
   // Comparison //

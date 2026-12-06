@@ -198,6 +198,9 @@ module cve2_core import cve2_pkg::*; #(
 
   logic [31:0] alu_adder_result_ex;    // Used to forward computed address to LSU
   logic [31:0] result_ex;
+  logic        rns_checker_error;  // RNS checker error signal
+  logic        rns_checker_error_d;
+  logic        rns_checker_error_q;
 
   // Multiplier Control
   logic        mult_en_ex;
@@ -559,12 +562,24 @@ module cve2_core import cve2_pkg::*; #(
     // Outputs
     .alu_adder_result_ex_o(alu_adder_result_ex),  // to LSU
     .result_ex_o          (result_ex),  // to ID
+    .ex_rns_error_o       (rns_checker_error),
 
     .branch_target_o  (branch_target_ex),  // to IF
     .branch_decision_o(branch_decision),  // to ID
 
     .ex_valid_o(ex_valid)
   );
+
+  //RNS checker error signal is registered to avoid glitches on the output
+  assign rns_checker_error_d = rns_checker_error;
+
+  always_ff @(posedge clk_i, negedge rst_ni) begin
+    if (!rst_ni) begin
+      rns_checker_error_q <= 1'b0;
+    end else begin
+      rns_checker_error_q <= rns_checker_error_d;
+    end
+  end
 
   /////////////////////
   // Load/store unit //

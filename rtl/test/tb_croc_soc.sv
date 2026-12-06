@@ -8,6 +8,10 @@
 
 `define TRACE_WAVE
 
+//Definisco il path dell'ALU per poter recuperare i segnali degli operandi e
+//fare l'injection dell'errore
+`define RNS_ALU_PATH i_croc_soc.i_croc.i_core_wrap.i_core.ex_block_i.alu_i
+
 module tb_croc_soc #(
   parameter int unsigned GpioCount = 32
 );
@@ -118,6 +122,102 @@ module tb_croc_soc #(
 
   logic [31:0] tb_data;
 
+  // ---------------------------------------------------------------------------
+  // RNS fault injection
+  // ---------------------------------------------------------------------------
+
+  //Leggiamo gli operandi ALU A e B'
+  wire [31:0] alu_operand_a = `RNS_ALU_PATH.operand_a_i;
+  wire [31:0] alu_operand_b = `RNS_ALU_PATH.operand_b_i;
+
+  //Definisco le operazioni da alterare, mettendo in AND i due valori degli operandi,
+  //in modo tale da poter ottenere un segnale che mi dice quando fare l'injection dell'errore.
+  //Le operazioni da alterare sono:
+  // ADD: 100 + 42
+  // ADD: 120 + 99
+  // SUB: 120 - 99
+  // SUB: 35 - 8
+  //Sono contenute nel file test_compute.c
+
+  // ADD: 120 + 99
+  wire target_add_100_42 =
+      //(`RNS_ALU_PATH.operator_i == cve2_pkg::ALU_ADD) &&
+      (alu_operand_a == 32'd100) &&
+      (alu_operand_b == 32'd42);
+
+  // ADD: 120 + 99
+  wire target_add_120_99 =
+      //(`RNS_ALU_PATH.operator_i == cve2_pkg::ALU_ADD) &&
+      (alu_operand_a == 32'd120) &&
+      (alu_operand_b == 32'd99);
+
+  // 120 - 21 = 99
+  wire target_sub_120_99 =
+      //(`RNS_ALU_PATH.operator_i == cve2_pkg::ALU_ADD) &&
+      (alu_operand_a == 32'd120) &&
+      (alu_operand_b == 32'd99);
+
+  // 35 - 27 = 8
+  wire target_sub_35_8 =
+      //(`RNS_ALU_PATH.operator_i == cve2_pkg::ALU_ADD) &&
+      (alu_operand_a == 32'd35) &&
+      (alu_operand_b == 32'd8);
+
+  wire target_operation =
+      target_add_100_42 ||
+      target_add_120_99 ||
+      target_sub_120_99 ||
+      target_sub_35_8;
+
+        always_comb begin
+    if (target_operation) begin
+      force `RNS_ALU_PATH.adder_result =
+          `RNS_ALU_PATH.adder_result ^ 32'h00000001;
+    end else begin
+      release `RNS_ALU_PATH.adder_result;
+    end
+  end
+
+ /*
+
+  //Variabile che indica lo stato del fault injection, se è attivo o meno, inizialmente è disattivo.
+  logic fault_active = 1'b0;
+
+  always @(negedge sys_clk) begin
+
+      if (!rst_n) begin
+          if (fault_active) begin
+              release `RNS_ALU_PATH.adder_result;
+          end
+
+          fault_active = 1'b0;
+      end
+
+      else begin
+
+          // Iniezione del fault quando viene riconosciuta
+          // una delle operazioni target
+          if (target_operation && !fault_active) begin
+
+              // Invertiamo il bit meno significativo
+              // del risultato calcolato dall'adder
+              force `RNS_ALU_PATH.adder_result =
+                  `RNS_ALU_PATH.adder_result ^ 32'h00000001;
+
+              fault_active = 1'b1;
+          end
+
+          // Rimuoviamo il fault quando l'operazione termina
+          else if (!target_operation && fault_active) begin
+
+              release `RNS_ALU_PATH.adder_result;
+
+              fault_active = 1'b0;
+          end
+
+      end
+  end */
+
   initial begin
     $timeformat(-9, 0, "ns", 12); // 1: scale (ns=-9), 2: decimals, 3: suffix, 4: print-field width
 
@@ -143,10 +243,10 @@ module tb_croc_soc #(
     i_vip.jtag_write_reg32(ClintBaseAddr, 32'h1);
 
     // halt core
-    i_vip.jtag_halt();
+    //i_vip.jtag_halt();
 
     // resume core
-    i_vip.jtag_resume();
+    //i_vip.jtag_resume();
 
     // wait for non-zero return value (written into core status register)
     $display("@%t | [CORE] Wait for end of code...", $time);
