@@ -1,0 +1,14 @@
+# Passo 2 - sintesi dell'ALU con il checker come black box.
+# Con --blackboxed-module l'istanza del checker resta una cella opaca: per ABC
+# la sua uscita e' un ingresso primario, quindi non puo' dimostrare error_o == 0.
+# Da lanciare dalla radice del repository (vedi rns_analysis/run_all.sh).
+
+read_liberty -lib ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+read_slang --blackboxed-module cve2_rns_checker --top cve2_alu rtl/cve2/cve2_pkg.sv rtl/cve2/cve2_rns_checker.sv rtl/cve2/cve2_alu.sv
+hierarchy -check -top cve2_alu
+proc
+synth -top cve2_alu -noabc
+abc -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+clean
+stat -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+write_verilog -noattr rns_analysis/netlists/alu_bb_ez130.v

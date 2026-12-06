@@ -1,0 +1,10 @@
+# Passo 3 - unione di ALU (passo 2) e checker (passo 1) in una netlist gerarchica.
+# Il select fa fallire lo script se l'istanza del checker manca.
+# Da lanciare dalla radice del repository (vedi rns_analysis/run_all.sh).
+
+read_liberty -lib ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+read_verilog rns_analysis/netlists/alu_bb_ez130.v rns_analysis/netlists/checker_ez130.v
+hierarchy -check -top cve2_alu
+select -assert-count 1 cve2_alu/t:cve2_rns_checker
+stat -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib -top cve2_alu
+write_verilog -noattr rns_analysis/netlists/alu_rns_ez130.v

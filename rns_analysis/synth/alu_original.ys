@@ -1,0 +1,14 @@
+# Riferimento - sintesi dell'ALU originale di CVE2, senza checker.
+# rtl/cve2/cve2_alu_original.sv e' identico a rtl/cve2/cve2_alu.sv di upstream.
+# Definisce anch'esso "module cve2_alu": non leggerlo insieme a rtl/cve2/cve2_alu.sv.
+# Da lanciare dalla radice del repository (vedi rns_analysis/run_all.sh).
+
+read_liberty -lib ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+read_slang --top cve2_alu rtl/cve2/cve2_pkg.sv rtl/cve2/cve2_alu_original.sv
+hierarchy -check -top cve2_alu
+proc
+synth -top cve2_alu -flatten -noabc
+abc -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+clean
+stat -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+write_verilog -noattr rns_analysis/netlists/alu_original_ez130.v

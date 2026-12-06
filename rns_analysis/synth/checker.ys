@@ -1,0 +1,13 @@
+# Passo 1 - sintesi del checker RNS da solo.
+# Gli ingressi sono porte libere, quindi error_o non e' costante e la logica resta.
+# Da lanciare dalla radice del repository (vedi rns_analysis/run_all.sh).
+
+read_liberty -lib ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+read_slang --top cve2_rns_checker rtl/cve2/cve2_rns_checker.sv
+hierarchy -check -top cve2_rns_checker
+proc
+synth -top cve2_rns_checker -flatten -noabc
+abc -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+clean
+stat -liberty ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+write_verilog -noattr rns_analysis/netlists/checker_ez130.v
