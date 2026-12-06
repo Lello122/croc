@@ -1,0 +1,199 @@
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+Startpoint: operator_i[4] (input port clocked by virtual_clk)
+Endpoint: rns_error_o (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ operator_i[4] (in)
+   0.24    0.24 ^ _0704_/Y (NOR3BX1)
+   0.19    0.43 ^ _0710_/Y (AND4X1)
+   0.06    0.49 v _0712_/Y (AOI31X1)
+   0.30    0.79 v _0721_/Y (AND4X1)
+   0.26    1.05 v _0812_/Y (AO211X1)
+   0.13    1.17 ^ _0880_/Y (MIN3X1)
+   0.09    1.26 v _0883_/Y (OAOI211X1)
+   0.13    1.39 ^ _0885_/Y (OAOI211X1)
+   0.10    1.50 v _0887_/Y (AOI211X1)
+   0.14    1.64 ^ _0889_/Y (OAI31X1)
+   0.09    1.73 v _0892_/Y (OAOI211X1)
+   0.13    1.86 ^ _0894_/Y (OAOI211X1)
+   0.10    1.96 v _0896_/Y (AOI211X1)
+   0.14    2.10 ^ _0898_/Y (OAI31X1)
+   0.12    2.22 v _0900_/Y (OAI211X1)
+   0.12    2.34 ^ _0923_/Y (AOI31X1)
+   0.09    2.43 v _0924_/Y (OAOI211X1)
+   0.14    2.57 ^ _0926_/Y (OAI31X1)
+   0.12    2.68 v _0974_/Y (OAI211X1)
+   0.12    2.80 ^ _0976_/Y (AOI31X1)
+   0.09    2.89 v _0978_/Y (AOI211X1)
+   0.13    3.02 ^ _0980_/Y (OAOI211X1)
+   0.11    3.14 v _0982_/Y (OAI211X1)
+   0.12    3.26 ^ _0984_/Y (AOI31X1)
+   0.09    3.35 v _0986_/Y (AOI211X1)
+   0.13    3.48 ^ _1042_/Y (OAI31X1)
+   0.11    3.59 ^ _1044_/Y (XNOR2X1)
+   0.14    3.73 v _1045_/Y (INVX1)
+   0.15    3.88 ^ i_cve2_rns_checker/_396_/Y (NOR4BBX1)
+   0.08    3.96 ^ i_cve2_rns_checker/_400_/Y (NAND3BX1)
+   0.08    4.04 ^ i_cve2_rns_checker/_401_/Y (AND2X1)
+   0.06    4.10 v i_cve2_rns_checker/_402_/Y (OAI21X1)
+   0.10    4.21 v i_cve2_rns_checker/_403_/Y (XNOR2X1)
+   0.09    4.29 ^ i_cve2_rns_checker/_408_/Y (AOI21X1)
+   0.13    4.43 ^ i_cve2_rns_checker/_439_/Y (XOR2X1)
+   0.12    4.54 ^ i_cve2_rns_checker/_445_/Y (OA211X1)
+   0.03    4.58 v i_cve2_rns_checker/_446_/Y (NOR2X1)
+   0.05    4.63 ^ i_cve2_rns_checker/_447_/Y (AOI21X1)
+   0.17    4.80 ^ i_cve2_rns_checker/_687_/Y (XOR3X1)
+   0.10    4.91 v i_cve2_rns_checker/_694_/Y (OAI21X1)
+   0.00    4.91 v rns_error_o (out)
+           4.91   data arrival time
+
+  10.00   10.00   clock virtual_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+   0.00   10.00   output external delay
+          10.00   data required time
+---------------------------------------------------------
+          10.00   data required time
+          -4.91   data arrival time
+---------------------------------------------------------
+           5.09   slack (MET)
+
+
+Startpoint: operand_b_i[1] (input port clocked by virtual_clk)
+Endpoint: result_o[1] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ operand_b_i[1] (in)
+   0.08    0.08 v _1470_/Y (OAI221X1)
+   0.07    0.16 ^ _1473_/Y (OAI211X1)
+   0.00    0.16 ^ result_o[1] (out)
+           0.16   data arrival time
+
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.16   data arrival time
+---------------------------------------------------------
+           0.16   slack (MET)
+
+
+Startpoint: operator_i[4] (input port clocked by virtual_clk)
+Endpoint: rns_error_o (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ operator_i[4] (in)
+   0.24    0.24 ^ _0704_/Y (NOR3BX1)
+   0.19    0.43 ^ _0710_/Y (AND4X1)
+   0.06    0.49 v _0712_/Y (AOI31X1)
+   0.30    0.79 v _0721_/Y (AND4X1)
+   0.26    1.05 v _0812_/Y (AO211X1)
+   0.13    1.17 ^ _0880_/Y (MIN3X1)
+   0.09    1.26 v _0883_/Y (OAOI211X1)
+   0.13    1.39 ^ _0885_/Y (OAOI211X1)
+   0.10    1.50 v _0887_/Y (AOI211X1)
+   0.14    1.64 ^ _0889_/Y (OAI31X1)
+   0.09    1.73 v _0892_/Y (OAOI211X1)
+   0.13    1.86 ^ _0894_/Y (OAOI211X1)
+   0.10    1.96 v _0896_/Y (AOI211X1)
+   0.14    2.10 ^ _0898_/Y (OAI31X1)
+   0.12    2.22 v _0900_/Y (OAI211X1)
+   0.12    2.34 ^ _0923_/Y (AOI31X1)
+   0.09    2.43 v _0924_/Y (OAOI211X1)
+   0.14    2.57 ^ _0926_/Y (OAI31X1)
+   0.12    2.68 v _0974_/Y (OAI211X1)
+   0.12    2.80 ^ _0976_/Y (AOI31X1)
+   0.09    2.89 v _0978_/Y (AOI211X1)
+   0.13    3.02 ^ _0980_/Y (OAOI211X1)
+   0.11    3.14 v _0982_/Y (OAI211X1)
+   0.12    3.26 ^ _0984_/Y (AOI31X1)
+   0.09    3.35 v _0986_/Y (AOI211X1)
+   0.13    3.48 ^ _1042_/Y (OAI31X1)
+   0.11    3.59 ^ _1044_/Y (XNOR2X1)
+   0.14    3.73 v _1045_/Y (INVX1)
+   0.15    3.88 ^ i_cve2_rns_checker/_396_/Y (NOR4BBX1)
+   0.08    3.96 ^ i_cve2_rns_checker/_400_/Y (NAND3BX1)
+   0.08    4.04 ^ i_cve2_rns_checker/_401_/Y (AND2X1)
+   0.06    4.10 v i_cve2_rns_checker/_402_/Y (OAI21X1)
+   0.10    4.21 v i_cve2_rns_checker/_403_/Y (XNOR2X1)
+   0.09    4.29 ^ i_cve2_rns_checker/_408_/Y (AOI21X1)
+   0.13    4.43 ^ i_cve2_rns_checker/_439_/Y (XOR2X1)
+   0.12    4.54 ^ i_cve2_rns_checker/_445_/Y (OA211X1)
+   0.03    4.58 v i_cve2_rns_checker/_446_/Y (NOR2X1)
+   0.05    4.63 ^ i_cve2_rns_checker/_447_/Y (AOI21X1)
+   0.17    4.80 ^ i_cve2_rns_checker/_687_/Y (XOR3X1)
+   0.10    4.91 v i_cve2_rns_checker/_694_/Y (OAI21X1)
+   0.00    4.91 v rns_error_o (out)
+           4.91   data arrival time
+
+  10.00   10.00   clock virtual_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+   0.00   10.00   output external delay
+          10.00   data required time
+---------------------------------------------------------
+          10.00   data required time
+          -4.91   data arrival time
+---------------------------------------------------------
+           5.09   slack (MET)
+
+
+Startpoint: multdiv_sel_i (input port clocked by virtual_clk)
+Endpoint: rns_error_o (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ multdiv_sel_i (in)
+   0.06    0.06 v _0876_/Y (NAND2BX1)
+   0.05    0.11 v i_cve2_rns_checker/_448_/Y (AND2X1)
+   0.03    0.15 ^ i_cve2_rns_checker/_685_/Y (AOAI211X1)
+   0.04    0.19 v i_cve2_rns_checker/_686_/Y (NAND2X1)
+   0.06    0.25 v i_cve2_rns_checker/_687_/Y (XOR3X1)
+   0.06    0.31 ^ i_cve2_rns_checker/_694_/Y (OAI21X1)
+   0.00    0.31 ^ rns_error_o (out)
+           0.31   data arrival time
+
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.31   data arrival time
+---------------------------------------------------------
+           0.31   slack (MET)
+
+

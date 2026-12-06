@@ -1,0 +1,92 @@
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+Startpoint: operator_i[4] (input port clocked by virtual_clk)
+Endpoint: result_o[0] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ operator_i[4] (in)
+   0.20    0.20 ^ _0725_/Y (NOR3BX1)
+   0.16    0.36 v _0728_/Y (NAND3X1)
+   0.14    0.49 v _0734_/Y (OA21X2)
+   0.27    0.76 v _0742_/Y (AND4X1)
+   0.18    0.95 ^ _0812_/Y (AOI221X1)
+   0.15    1.09 ^ _0824_/Y (XOR2X1)
+   0.09    1.18 v _0826_/Y (OAOI211X1)
+   0.14    1.32 ^ _0829_/Y (OAOI211X1)
+   0.10    1.42 v _0831_/Y (AOI211X1)
+   0.13    1.56 ^ _0833_/Y (OAOI211X1)
+   0.13    1.69 v _0836_/Y (OAI211X1)
+   0.12    1.81 ^ _0838_/Y (AOI31X1)
+   0.09    1.90 v _0840_/Y (AOI211X1)
+   0.13    2.03 ^ _0842_/Y (OAOI211X1)
+   0.11    2.14 v _0844_/Y (OAI211X1)
+   0.12    2.26 ^ _0870_/Y (AOI31X1)
+   0.09    2.35 v _0872_/Y (AOI211X1)
+   0.14    2.49 ^ _0874_/Y (OAI31X1)
+   0.12    2.60 v _0932_/Y (OAI211X1)
+   0.12    2.72 ^ _0934_/Y (AOI31X1)
+   0.09    2.81 v _0936_/Y (AOI211X1)
+   0.13    2.94 ^ _0938_/Y (OAOI211X1)
+   0.13    3.08 v _0940_/Y (OAI211X1)
+   0.14    3.21 v _0942_/Y (AO31X1)
+   0.12    3.33 v _0943_/Y (OA211X1)
+   0.13    3.46 ^ _0992_/Y (OAI31X1)
+   0.13    3.59 v _0993_/Y (XNOR2X1)
+   0.15    3.74 ^ _0994_/Y (INVX1)
+   0.10    3.84 ^ _1463_/Y (AO211X1)
+   0.14    3.98 ^ _1465_/Y (AND4X1)
+   0.16    4.14 v _1481_/Y (OAI211X1)
+   0.00    4.14 v result_o[0] (out)
+           4.14   data arrival time
+
+  10.00   10.00   clock virtual_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+   0.00   10.00   output external delay
+          10.00   data required time
+---------------------------------------------------------
+          10.00   data required time
+          -4.14   data arrival time
+---------------------------------------------------------
+           5.86   slack (MET)
+
+
+Startpoint: operand_b_i[4] (input port clocked by virtual_clk)
+Endpoint: result_o[4] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ operand_b_i[4] (in)
+   0.08    0.08 v _1411_/Y (OAI221X1)
+   0.07    0.15 ^ _1414_/Y (NAND2X1)
+   0.00    0.15 ^ result_o[4] (out)
+           0.15   data arrival time
+
+   0.00    0.00   clock virtual_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.15   data arrival time
+---------------------------------------------------------
+           0.15   slack (MET)
+
+

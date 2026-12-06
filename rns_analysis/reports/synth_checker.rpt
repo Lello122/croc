@@ -1,0 +1,1430 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `rns_analysis/synth/checker.ys' --
+
+1. Executing Liberty frontend: ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+Imported 214 cell types from liberty file.
+
+2. Executing SLANG frontend.
+Top level design units:
+    cve2_rns_checker
+
+
+Build succeeded: 0 errors, 0 warnings
+
+2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.5. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.6. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.7. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+
+3.2. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+Removed 0 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5. Executing SYNTH pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1.1. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+
+5.1.2. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+Removed 0 unused modules.
+
+5.2. Executing PROC pass (convert processes to netlists).
+
+5.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+5.2.4. Executing PROC_INIT pass (extract init attributes).
+
+5.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+5.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+5.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.3. Executing CHECK pass (checking for obvious problems).
+Checking module cve2_rns_checker...
+Found and reported 0 problems.
+
+5.4. Executing FLATTEN pass (flatten design).
+
+5.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+Removed 0 unused cells and 145 unused wires.
+<suppressed ~343 debug messages>
+
+5.7. Executing CHECK pass (checking for obvious problems).
+Checking module cve2_rns_checker...
+Found and reported 0 problems.
+
+5.8. Executing OPT pass (performing simple optimizations).
+
+5.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 383 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cve2_rns_checker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+5.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cve2_rns_checker.
+Performed a total of 0 changes.
+
+5.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 383 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+5.9. Executing FSM pass (extract and optimize FSM).
+
+5.9.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.9.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.9.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.9.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.9.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.9.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.9.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.9.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+5.10. Executing OPT pass (performing simple optimizations).
+
+5.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 383 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cve2_rns_checker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+5.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cve2_rns_checker.
+Performed a total of 0 changes.
+
+5.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 383 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+5.11. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$96 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$96 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$98 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$99 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$100 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$105 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$105 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$107 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$108 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$109 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$114 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$114 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$116 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$117 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$118 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$123 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$123 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$125 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$126 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$127 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$132 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$132 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$134 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$135 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$136 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$141 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$141 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$143 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$144 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$145 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$150 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$150 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$152 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$153 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$154 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$159 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$159 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$161 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$162 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$163 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$168 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$168 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$170 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$171 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$172 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$177 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$177 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$179 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$180 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$181 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$186 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$186 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$188 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$189 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$190 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$195 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$195 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$197 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$198 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$199 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$204 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$204 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$206 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$207 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$208 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$213 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$213 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$215 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$216 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$217 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$222 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$222 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$224 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$225 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$226 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$330 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$330 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$332 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$333 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$334 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$339 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$339 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$341 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$342 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$343 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$348 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$348 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$350 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$351 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$352 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$357 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$357 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$359 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$360 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$361 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$366 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$366 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$368 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$369 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$370 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$375 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$375 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$377 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$378 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$379 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$384 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$384 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$386 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$387 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$388 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$393 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$393 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$395 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$396 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$397 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$402 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$402 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$404 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$405 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$406 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$411 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$411 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$413 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$414 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$415 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$420 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$420 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$422 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$423 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$424 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$429 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$429 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$431 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$432 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$433 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$438 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$438 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$440 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$441 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$442 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$447 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$447 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$449 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$450 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$451 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$456 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$456 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$458 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$459 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$460 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$468 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$468 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$470 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$471 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$472 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$482 ($add).
+Removed top 2 bits (of 3) from port B of cell cve2_rns_checker.$482 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$483 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$485 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$486 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$487 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$585 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$585 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$587 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$588 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$589 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$594 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$594 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$596 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$597 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$598 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$603 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$603 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$605 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$606 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$607 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$612 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$612 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$614 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$615 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$616 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$621 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$621 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$623 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$624 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$625 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$630 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$630 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$632 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$633 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$634 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$639 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$639 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$641 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$642 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$643 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$648 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$648 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$650 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$651 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$652 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$657 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$657 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$659 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$660 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$661 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$666 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$666 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$668 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$669 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$670 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$675 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$675 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$677 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$678 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$679 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$684 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$684 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$686 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$687 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$688 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$693 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$693 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$695 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$696 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$697 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$702 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$702 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$704 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$705 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$706 ($mux).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$711 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$711 ($add).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$713 ($gt).
+Removed top 1 bits (of 3) from port B of cell cve2_rns_checker.$714 ($sub).
+Removed top 1 bits (of 3) from mux cell cve2_rns_checker.$715 ($mux).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$99 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$99 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$108 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$108 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$117 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$117 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$126 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$126 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$135 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$135 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$144 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$144 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$153 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$153 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$162 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$162 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$171 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$171 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$180 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$180 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$189 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$189 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$198 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$198 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$207 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$207 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$216 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$216 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$225 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$225 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$333 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$333 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$342 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$342 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$351 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$351 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$360 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$360 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$369 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$369 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$378 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$378 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$387 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$387 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$396 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$396 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$405 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$405 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$414 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$414 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$423 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$423 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$432 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$432 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$441 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$441 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$450 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$450 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$459 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$459 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$471 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$471 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$486 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$486 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$588 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$588 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$597 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$597 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$606 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$606 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$615 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$615 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$624 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$624 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$633 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$633 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$642 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$642 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$651 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$651 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$660 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$660 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$669 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$669 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$678 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$678 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$687 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$687 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$696 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$696 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$705 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$705 ($sub).
+Removed top 1 bits (of 3) from port Y of cell cve2_rns_checker.$714 ($sub).
+Removed top 1 bits (of 3) from port A of cell cve2_rns_checker.$714 ($sub).
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$432y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$423y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$414y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$405y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$396y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$387y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$378y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$369y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$360y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$351y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$342y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$333y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$486y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$588y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$597y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$606y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$471y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$225y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$615y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$216y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$207y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$198y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$189y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$624y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$180y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$171y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$162y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$153y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$633y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$144y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$135y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$126y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$117y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$642y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$108y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$99y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$459y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$651y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$660y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$669y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$678y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$450y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$687y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$696y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$705y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$714y.
+Removed top 1 bits (of 3) from wire cve2_rns_checker.$441y.
+
+5.12. Executing PEEPOPT pass (run peephole optimizers).
+
+5.13. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+Removed 0 unused cells and 94 unused wires.
+<suppressed ~1 debug messages>
+
+5.14. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module cve2_rns_checker:
+  creating $macc model for $378 ($sub).
+  creating $macc model for $375 ($add).
+  creating $macc model for $633 ($sub).
+  creating $macc model for $369 ($sub).
+  creating $macc model for $366 ($add).
+  creating $macc model for $705 ($sub).
+  creating $macc model for $360 ($sub).
+  creating $macc model for $357 ($add).
+  creating $macc model for $630 ($add).
+  creating $macc model for $351 ($sub).
+  creating $macc model for $348 ($add).
+  creating $macc model for $669 ($sub).
+  creating $macc model for $342 ($sub).
+  creating $macc model for $339 ($add).
+  creating $macc model for $333 ($sub).
+  creating $macc model for $330 ($add).
+  creating $macc model for $624 ($sub).
+  creating $macc model for $666 ($add).
+  creating $macc model for $621 ($add).
+  creating $macc model for $711 ($add).
+  creating $macc model for $702 ($add).
+  creating $macc model for $687 ($sub).
+  creating $macc model for $615 ($sub).
+  creating $macc model for $486 ($sub).
+  creating $macc model for $225 ($sub).
+  creating $macc model for $222 ($add).
+  creating $macc model for $612 ($add).
+  creating $macc model for $483 ($add).
+  creating $macc model for $482 ($add).
+  creating $macc model for $660 ($sub).
+  creating $macc model for $216 ($sub).
+  creating $macc model for $213 ($add).
+  creating $macc model for $657 ($add).
+  creating $macc model for $207 ($sub).
+  creating $macc model for $606 ($sub).
+  creating $macc model for $204 ($add).
+  creating $macc model for $471 ($sub).
+  creating $macc model for $198 ($sub).
+  creating $macc model for $195 ($add).
+  creating $macc model for $603 ($add).
+  creating $macc model for $468 ($add).
+  creating $macc model for $684 ($add).
+  creating $macc model for $714 ($sub).
+  creating $macc model for $189 ($sub).
+  creating $macc model for $186 ($add).
+  creating $macc model for $597 ($sub).
+  creating $macc model for $180 ($sub).
+  creating $macc model for $177 ($add).
+  creating $macc model for $459 ($sub).
+  creating $macc model for $651 ($sub).
+  creating $macc model for $456 ($add).
+  creating $macc model for $171 ($sub).
+  creating $macc model for $594 ($add).
+  creating $macc model for $168 ($add).
+  creating $macc model for $648 ($add).
+  creating $macc model for $162 ($sub).
+  creating $macc model for $450 ($sub).
+  creating $macc model for $159 ($add).
+  creating $macc model for $447 ($add).
+  creating $macc model for $153 ($sub).
+  creating $macc model for $588 ($sub).
+  creating $macc model for $150 ($add).
+  creating $macc model for $441 ($sub).
+  creating $macc model for $144 ($sub).
+  creating $macc model for $141 ($add).
+  creating $macc model for $585 ($add).
+  creating $macc model for $438 ($add).
+  creating $macc model for $678 ($sub).
+  creating $macc model for $135 ($sub).
+  creating $macc model for $132 ($add).
+  creating $macc model for $432 ($sub).
+  creating $macc model for $126 ($sub).
+  creating $macc model for $123 ($add).
+  creating $macc model for $429 ($add).
+  creating $macc model for $117 ($sub).
+  creating $macc model for $114 ($add).
+  creating $macc model for $423 ($sub).
+  creating $macc model for $642 ($sub).
+  creating $macc model for $108 ($sub).
+  creating $macc model for $420 ($add).
+  creating $macc model for $105 ($add).
+  creating $macc model for $99 ($sub).
+  creating $macc model for $96 ($add).
+  creating $macc model for $414 ($sub).
+  creating $macc model for $411 ($add).
+  creating $macc model for $696 ($sub).
+  creating $macc model for $639 ($add).
+  creating $macc model for $405 ($sub).
+  creating $macc model for $402 ($add).
+  creating $macc model for $675 ($add).
+  creating $macc model for $396 ($sub).
+  creating $macc model for $393 ($add).
+  creating $macc model for $387 ($sub).
+  creating $macc model for $384 ($add).
+  creating $macc model for $693 ($add).
+  merging $macc model for $482 into $483.
+  creating $alu model for $macc $384.
+  creating $alu model for $macc $387.
+  creating $alu model for $macc $393.
+  creating $alu model for $macc $396.
+  creating $alu model for $macc $675.
+  creating $alu model for $macc $402.
+  creating $alu model for $macc $405.
+  creating $alu model for $macc $639.
+  creating $alu model for $macc $696.
+  creating $alu model for $macc $411.
+  creating $alu model for $macc $414.
+  creating $alu model for $macc $96.
+  creating $alu model for $macc $99.
+  creating $alu model for $macc $105.
+  creating $alu model for $macc $420.
+  creating $alu model for $macc $108.
+  creating $alu model for $macc $642.
+  creating $alu model for $macc $423.
+  creating $alu model for $macc $114.
+  creating $alu model for $macc $117.
+  creating $alu model for $macc $429.
+  creating $alu model for $macc $123.
+  creating $alu model for $macc $126.
+  creating $alu model for $macc $432.
+  creating $alu model for $macc $132.
+  creating $alu model for $macc $135.
+  creating $alu model for $macc $678.
+  creating $alu model for $macc $438.
+  creating $alu model for $macc $585.
+  creating $alu model for $macc $141.
+  creating $alu model for $macc $144.
+  creating $alu model for $macc $441.
+  creating $alu model for $macc $150.
+  creating $alu model for $macc $588.
+  creating $alu model for $macc $153.
+  creating $alu model for $macc $447.
+  creating $alu model for $macc $159.
+  creating $alu model for $macc $450.
+  creating $alu model for $macc $162.
+  creating $alu model for $macc $648.
+  creating $alu model for $macc $168.
+  creating $alu model for $macc $594.
+  creating $alu model for $macc $171.
+  creating $alu model for $macc $456.
+  creating $alu model for $macc $651.
+  creating $alu model for $macc $459.
+  creating $alu model for $macc $177.
+  creating $alu model for $macc $180.
+  creating $alu model for $macc $597.
+  creating $alu model for $macc $186.
+  creating $alu model for $macc $189.
+  creating $alu model for $macc $714.
+  creating $alu model for $macc $684.
+  creating $alu model for $macc $468.
+  creating $alu model for $macc $603.
+  creating $alu model for $macc $195.
+  creating $alu model for $macc $198.
+  creating $alu model for $macc $471.
+  creating $alu model for $macc $204.
+  creating $alu model for $macc $606.
+  creating $alu model for $macc $207.
+  creating $alu model for $macc $657.
+  creating $alu model for $macc $213.
+  creating $alu model for $macc $216.
+  creating $alu model for $macc $660.
+  creating $alu model for $macc $693.
+  creating $alu model for $macc $483.
+  creating $alu model for $macc $612.
+  creating $alu model for $macc $222.
+  creating $alu model for $macc $225.
+  creating $alu model for $macc $486.
+  creating $alu model for $macc $615.
+  creating $alu model for $macc $687.
+  creating $alu model for $macc $702.
+  creating $alu model for $macc $711.
+  creating $alu model for $macc $621.
+  creating $alu model for $macc $666.
+  creating $alu model for $macc $624.
+  creating $alu model for $macc $330.
+  creating $alu model for $macc $333.
+  creating $alu model for $macc $339.
+  creating $alu model for $macc $342.
+  creating $alu model for $macc $669.
+  creating $alu model for $macc $348.
+  creating $alu model for $macc $351.
+  creating $alu model for $macc $630.
+  creating $alu model for $macc $357.
+  creating $alu model for $macc $360.
+  creating $alu model for $macc $705.
+  creating $alu model for $macc $366.
+  creating $alu model for $macc $369.
+  creating $alu model for $macc $633.
+  creating $alu model for $macc $375.
+  creating $alu model for $macc $378.
+  creating $alu model for $377 ($gt): new $alu
+  creating $alu model for $368 ($gt): new $alu
+  creating $alu model for $632 ($gt): new $alu
+  creating $alu model for $359 ($gt): new $alu
+  creating $alu model for $350 ($gt): new $alu
+  creating $alu model for $341 ($gt): new $alu
+  creating $alu model for $668 ($gt): new $alu
+  creating $alu model for $704 ($gt): new $alu
+  creating $alu model for $332 ($gt): new $alu
+  creating $alu model for $623 ($gt): new $alu
+  creating $alu model for $614 ($gt): new $alu
+  creating $alu model for $224 ($gt): new $alu
+  creating $alu model for $485 ($gt): new $alu
+  creating $alu model for $215 ($gt): new $alu
+  creating $alu model for $659 ($gt): new $alu
+  creating $alu model for $686 ($gt): new $alu
+  creating $alu model for $206 ($gt): new $alu
+  creating $alu model for $605 ($gt): new $alu
+  creating $alu model for $197 ($gt): new $alu
+  creating $alu model for $470 ($gt): new $alu
+  creating $alu model for $188 ($gt): new $alu
+  creating $alu model for $713 ($gt): new $alu
+  creating $alu model for $596 ($gt): new $alu
+  creating $alu model for $179 ($gt): new $alu
+  creating $alu model for $458 ($gt): new $alu
+  creating $alu model for $170 ($gt): new $alu
+  creating $alu model for $650 ($gt): new $alu
+  creating $alu model for $161 ($gt): new $alu
+  creating $alu model for $449 ($gt): new $alu
+  creating $alu model for $152 ($gt): new $alu
+  creating $alu model for $587 ($gt): new $alu
+  creating $alu model for $143 ($gt): new $alu
+  creating $alu model for $440 ($gt): new $alu
+  creating $alu model for $134 ($gt): new $alu
+  creating $alu model for $677 ($gt): new $alu
+  creating $alu model for $431 ($gt): new $alu
+  creating $alu model for $125 ($gt): new $alu
+  creating $alu model for $116 ($gt): new $alu
+  creating $alu model for $422 ($gt): new $alu
+  creating $alu model for $107 ($gt): new $alu
+  creating $alu model for $641 ($gt): new $alu
+  creating $alu model for $98 ($gt): new $alu
+  creating $alu model for $413 ($gt): new $alu
+  creating $alu model for $404 ($gt): new $alu
+  creating $alu model for $395 ($gt): new $alu
+  creating $alu model for $695 ($gt): new $alu
+  creating $alu model for $386 ($gt): new $alu
+  creating $alu cell for $386: $auto$alumacc.cc:548:replace_alu$95
+  creating $alu cell for $695: $auto$alumacc.cc:548:replace_alu$106
+  creating $alu cell for $395: $auto$alumacc.cc:548:replace_alu$117
+  creating $alu cell for $404: $auto$alumacc.cc:548:replace_alu$128
+  creating $alu cell for $413: $auto$alumacc.cc:548:replace_alu$139
+  creating $alu cell for $98: $auto$alumacc.cc:548:replace_alu$150
+  creating $alu cell for $641: $auto$alumacc.cc:548:replace_alu$161
+  creating $alu cell for $107: $auto$alumacc.cc:548:replace_alu$172
+  creating $alu cell for $422: $auto$alumacc.cc:548:replace_alu$183
+  creating $alu cell for $116: $auto$alumacc.cc:548:replace_alu$194
+  creating $alu cell for $125: $auto$alumacc.cc:548:replace_alu$205
+  creating $alu cell for $431: $auto$alumacc.cc:548:replace_alu$216
+  creating $alu cell for $677: $auto$alumacc.cc:548:replace_alu$227
+  creating $alu cell for $134: $auto$alumacc.cc:548:replace_alu$238
+  creating $alu cell for $440: $auto$alumacc.cc:548:replace_alu$249
+  creating $alu cell for $143: $auto$alumacc.cc:548:replace_alu$260
+  creating $alu cell for $587: $auto$alumacc.cc:548:replace_alu$271
+  creating $alu cell for $152: $auto$alumacc.cc:548:replace_alu$282
+  creating $alu cell for $449: $auto$alumacc.cc:548:replace_alu$293
+  creating $alu cell for $161: $auto$alumacc.cc:548:replace_alu$304
+  creating $alu cell for $650: $auto$alumacc.cc:548:replace_alu$315
+  creating $alu cell for $170: $auto$alumacc.cc:548:replace_alu$326
+  creating $alu cell for $458: $auto$alumacc.cc:548:replace_alu$337
+  creating $alu cell for $179: $auto$alumacc.cc:548:replace_alu$348
+  creating $alu cell for $596: $auto$alumacc.cc:548:replace_alu$359
+  creating $alu cell for $713: $auto$alumacc.cc:548:replace_alu$370
+  creating $alu cell for $188: $auto$alumacc.cc:548:replace_alu$381
+  creating $alu cell for $470: $auto$alumacc.cc:548:replace_alu$392
+  creating $alu cell for $197: $auto$alumacc.cc:548:replace_alu$403
+  creating $alu cell for $605: $auto$alumacc.cc:548:replace_alu$414
+  creating $alu cell for $206: $auto$alumacc.cc:548:replace_alu$425
+  creating $alu cell for $686: $auto$alumacc.cc:548:replace_alu$436
+  creating $alu cell for $659: $auto$alumacc.cc:548:replace_alu$447
+  creating $alu cell for $215: $auto$alumacc.cc:548:replace_alu$458
+  creating $alu cell for $485: $auto$alumacc.cc:548:replace_alu$469
+  creating $alu cell for $224: $auto$alumacc.cc:548:replace_alu$480
+  creating $alu cell for $614: $auto$alumacc.cc:548:replace_alu$491
+  creating $alu cell for $623: $auto$alumacc.cc:548:replace_alu$502
+  creating $alu cell for $332: $auto$alumacc.cc:548:replace_alu$513
+  creating $alu cell for $704: $auto$alumacc.cc:548:replace_alu$524
+  creating $alu cell for $668: $auto$alumacc.cc:548:replace_alu$535
+  creating $alu cell for $341: $auto$alumacc.cc:548:replace_alu$546
+  creating $alu cell for $350: $auto$alumacc.cc:548:replace_alu$557
+  creating $alu cell for $359: $auto$alumacc.cc:548:replace_alu$568
+  creating $alu cell for $632: $auto$alumacc.cc:548:replace_alu$579
+  creating $alu cell for $368: $auto$alumacc.cc:548:replace_alu$590
+  creating $alu cell for $377: $auto$alumacc.cc:548:replace_alu$601
+  creating $alu cell for $378: $auto$alumacc.cc:548:replace_alu$612
+  creating $alu cell for $375: $auto$alumacc.cc:548:replace_alu$615
+  creating $alu cell for $633: $auto$alumacc.cc:548:replace_alu$618
+  creating $alu cell for $369: $auto$alumacc.cc:548:replace_alu$621
+  creating $alu cell for $366: $auto$alumacc.cc:548:replace_alu$624
+  creating $alu cell for $705: $auto$alumacc.cc:548:replace_alu$627
+  creating $alu cell for $360: $auto$alumacc.cc:548:replace_alu$630
+  creating $alu cell for $357: $auto$alumacc.cc:548:replace_alu$633
+  creating $alu cell for $630: $auto$alumacc.cc:548:replace_alu$636
+  creating $alu cell for $351: $auto$alumacc.cc:548:replace_alu$639
+  creating $alu cell for $348: $auto$alumacc.cc:548:replace_alu$642
+  creating $alu cell for $669: $auto$alumacc.cc:548:replace_alu$645
+  creating $alu cell for $342: $auto$alumacc.cc:548:replace_alu$648
+  creating $alu cell for $339: $auto$alumacc.cc:548:replace_alu$651
+  creating $alu cell for $333: $auto$alumacc.cc:548:replace_alu$654
+  creating $alu cell for $330: $auto$alumacc.cc:548:replace_alu$657
+  creating $alu cell for $624: $auto$alumacc.cc:548:replace_alu$660
+  creating $alu cell for $666: $auto$alumacc.cc:548:replace_alu$663
+  creating $alu cell for $621: $auto$alumacc.cc:548:replace_alu$666
+  creating $alu cell for $711: $auto$alumacc.cc:548:replace_alu$669
+  creating $alu cell for $702: $auto$alumacc.cc:548:replace_alu$672
+  creating $alu cell for $687: $auto$alumacc.cc:548:replace_alu$675
+  creating $alu cell for $615: $auto$alumacc.cc:548:replace_alu$678
+  creating $alu cell for $486: $auto$alumacc.cc:548:replace_alu$681
+  creating $alu cell for $225: $auto$alumacc.cc:548:replace_alu$684
+  creating $alu cell for $222: $auto$alumacc.cc:548:replace_alu$687
+  creating $alu cell for $612: $auto$alumacc.cc:548:replace_alu$690
+  creating $alu cell for $483: $auto$alumacc.cc:548:replace_alu$693
+  creating $alu cell for $693: $auto$alumacc.cc:548:replace_alu$696
+  creating $alu cell for $660: $auto$alumacc.cc:548:replace_alu$699
+  creating $alu cell for $216: $auto$alumacc.cc:548:replace_alu$702
+  creating $alu cell for $213: $auto$alumacc.cc:548:replace_alu$705
+  creating $alu cell for $657: $auto$alumacc.cc:548:replace_alu$708
+  creating $alu cell for $207: $auto$alumacc.cc:548:replace_alu$711
+  creating $alu cell for $606: $auto$alumacc.cc:548:replace_alu$714
+  creating $alu cell for $204: $auto$alumacc.cc:548:replace_alu$717
+  creating $alu cell for $471: $auto$alumacc.cc:548:replace_alu$720
+  creating $alu cell for $198: $auto$alumacc.cc:548:replace_alu$723
+  creating $alu cell for $195: $auto$alumacc.cc:548:replace_alu$726
+  creating $alu cell for $603: $auto$alumacc.cc:548:replace_alu$729
+  creating $alu cell for $468: $auto$alumacc.cc:548:replace_alu$732
+  creating $alu cell for $684: $auto$alumacc.cc:548:replace_alu$735
+  creating $alu cell for $714: $auto$alumacc.cc:548:replace_alu$738
+  creating $alu cell for $189: $auto$alumacc.cc:548:replace_alu$741
+  creating $alu cell for $186: $auto$alumacc.cc:548:replace_alu$744
+  creating $alu cell for $597: $auto$alumacc.cc:548:replace_alu$747
+  creating $alu cell for $180: $auto$alumacc.cc:548:replace_alu$750
+  creating $alu cell for $177: $auto$alumacc.cc:548:replace_alu$753
+  creating $alu cell for $459: $auto$alumacc.cc:548:replace_alu$756
+  creating $alu cell for $651: $auto$alumacc.cc:548:replace_alu$759
+  creating $alu cell for $456: $auto$alumacc.cc:548:replace_alu$762
+  creating $alu cell for $171: $auto$alumacc.cc:548:replace_alu$765
+  creating $alu cell for $594: $auto$alumacc.cc:548:replace_alu$768
+  creating $alu cell for $168: $auto$alumacc.cc:548:replace_alu$771
+  creating $alu cell for $648: $auto$alumacc.cc:548:replace_alu$774
+  creating $alu cell for $162: $auto$alumacc.cc:548:replace_alu$777
+  creating $alu cell for $450: $auto$alumacc.cc:548:replace_alu$780
+  creating $alu cell for $159: $auto$alumacc.cc:548:replace_alu$783
+  creating $alu cell for $447: $auto$alumacc.cc:548:replace_alu$786
+  creating $alu cell for $153: $auto$alumacc.cc:548:replace_alu$789
+  creating $alu cell for $588: $auto$alumacc.cc:548:replace_alu$792
+  creating $alu cell for $150: $auto$alumacc.cc:548:replace_alu$795
+  creating $alu cell for $441: $auto$alumacc.cc:548:replace_alu$798
+  creating $alu cell for $144: $auto$alumacc.cc:548:replace_alu$801
+  creating $alu cell for $141: $auto$alumacc.cc:548:replace_alu$804
+  creating $alu cell for $585: $auto$alumacc.cc:548:replace_alu$807
+  creating $alu cell for $438: $auto$alumacc.cc:548:replace_alu$810
+  creating $alu cell for $678: $auto$alumacc.cc:548:replace_alu$813
+  creating $alu cell for $135: $auto$alumacc.cc:548:replace_alu$816
+  creating $alu cell for $132: $auto$alumacc.cc:548:replace_alu$819
+  creating $alu cell for $432: $auto$alumacc.cc:548:replace_alu$822
+  creating $alu cell for $126: $auto$alumacc.cc:548:replace_alu$825
+  creating $alu cell for $123: $auto$alumacc.cc:548:replace_alu$828
+  creating $alu cell for $429: $auto$alumacc.cc:548:replace_alu$831
+  creating $alu cell for $117: $auto$alumacc.cc:548:replace_alu$834
+  creating $alu cell for $114: $auto$alumacc.cc:548:replace_alu$837
+  creating $alu cell for $423: $auto$alumacc.cc:548:replace_alu$840
+  creating $alu cell for $642: $auto$alumacc.cc:548:replace_alu$843
+  creating $alu cell for $108: $auto$alumacc.cc:548:replace_alu$846
+  creating $alu cell for $420: $auto$alumacc.cc:548:replace_alu$849
+  creating $alu cell for $105: $auto$alumacc.cc:548:replace_alu$852
+  creating $alu cell for $99: $auto$alumacc.cc:548:replace_alu$855
+  creating $alu cell for $96: $auto$alumacc.cc:548:replace_alu$858
+  creating $alu cell for $414: $auto$alumacc.cc:548:replace_alu$861
+  creating $alu cell for $411: $auto$alumacc.cc:548:replace_alu$864
+  creating $alu cell for $696: $auto$alumacc.cc:548:replace_alu$867
+  creating $alu cell for $639: $auto$alumacc.cc:548:replace_alu$870
+  creating $alu cell for $405: $auto$alumacc.cc:548:replace_alu$873
+  creating $alu cell for $402: $auto$alumacc.cc:548:replace_alu$876
+  creating $alu cell for $675: $auto$alumacc.cc:548:replace_alu$879
+  creating $alu cell for $396: $auto$alumacc.cc:548:replace_alu$882
+  creating $alu cell for $393: $auto$alumacc.cc:548:replace_alu$885
+  creating $alu cell for $387: $auto$alumacc.cc:548:replace_alu$888
+  creating $alu cell for $384: $auto$alumacc.cc:548:replace_alu$891
+  created 141 $alu and 0 $macc cells.
+
+5.15. Executing SHARE pass (SAT-based resource sharing).
+
+5.16. Executing OPT pass (performing simple optimizations).
+
+5.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+<suppressed ~47 debug messages>
+
+5.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 571 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cve2_rns_checker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+5.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cve2_rns_checker.
+Performed a total of 0 changes.
+
+5.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 571 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+Removed 48 unused cells and 95 unused wires.
+<suppressed ~49 debug messages>
+
+5.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cve2_rns_checker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+5.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cve2_rns_checker.
+Performed a total of 0 changes.
+
+5.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 523 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5.17. Executing MEMORY pass.
+
+5.17.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.17.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.17.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.17.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.17.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.17.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.17.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.17.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.17.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.17.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.19. Executing OPT pass (performing simple optimizations).
+
+5.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+<suppressed ~47 debug messages>
+
+5.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 570 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.19.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.19.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+Removed 0 unused cells and 47 unused wires.
+<suppressed ~1 debug messages>
+
+5.19.5. Finished fast OPT passes.
+
+5.20. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+5.21. Executing OPT pass (performing simple optimizations).
+
+5.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 570 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \cve2_rns_checker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~94 debug messages>
+
+5.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \cve2_rns_checker.
+Performed a total of 0 changes.
+
+5.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 570 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Removed a total of 0 cells.
+
+5.21.6. Executing OPT_SHARE pass.
+
+5.21.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+
+5.21.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+
+5.21.10. Finished fast OPT passes. (There is nothing left to do.)
+
+5.22. Executing TECHMAP pass (map to technology primitives).
+
+5.22.1. Executing Verilog-2005 frontend: /foss/tools/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/foss/tools/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+5.22.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$649fc39eef2451024566705288528c8671211199\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3243 debug messages>
+
+5.23. Executing OPT pass (performing simple optimizations).
+
+5.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module cve2_rns_checker.
+<suppressed ~2773 debug messages>
+
+5.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\cve2_rns_checker'.
+Computing hashes of 1324 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+Computing hashes of 1277 cells of `\cve2_rns_checker'.
+Finding duplicate cells in `\cve2_rns_checker'.
+<suppressed ~141 debug messages>
+Removed a total of 47 cells.
+
+5.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \cve2_rns_checker..
+Removed 235 unused cells and 6017 unused wires.
+<suppressed ~236 debug messages>
+
+5.23.5. Finished fast OPT passes.
+
+5.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `cve2_rns_checker'. Setting top module to cve2_rns_checker.
+
+5.24.1. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+
+5.24.2. Analyzing design hierarchy..
+Top module:  \cve2_rns_checker
+Removed 0 unused modules.
+
+5.25. Printing statistics.
+
+=== cve2_rns_checker ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      881 wires
+     1939 wire bits
+      220 public wires
+      854 public wire bits
+        5 ports
+      133 port bits
+     1042 cells
+      379   $_AND_
+       94   $_MUX_
+      237   $_NOT_
+      142   $_OR_
+      190   $_XOR_
+
+5.26. Executing CHECK pass (checking for obvious problems).
+Checking module cve2_rns_checker...
+Found and reported 0 problems.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\cve2_rns_checker' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-1000/yosys_merged_2c745312.scl (1 files)
+
+6.1.1. Executed ABC.
+Extracted 1042 gates and 1141 wires to a netlist network with 99 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 22 2026 15:09:22)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-1000/yosys_merged_2c745312.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FAX1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:            AND2X1 cells:       13
+ABC RESULTS:           AND3BX1 cells:        1
+ABC RESULTS:            AND3X1 cells:        1
+ABC RESULTS:            AND4X1 cells:        1
+ABC RESULTS:           AO211X1 cells:       15
+ABC RESULTS:            AO21X2 cells:        3
+ABC RESULTS:            AO22X1 cells:        1
+ABC RESULTS:            AO31X1 cells:        6
+ABC RESULTS:         AOAI211X1 cells:       14
+ABC RESULTS:          AOI211X1 cells:        5
+ABC RESULTS:          AOI21BX1 cells:        4
+ABC RESULTS:           AOI21X1 cells:        5
+ABC RESULTS:           AOI22X1 cells:        1
+ABC RESULTS:          AOI2B1X1 cells:        2
+ABC RESULTS:         AOI2B2BX1 cells:       22
+ABC RESULTS:         AOI2BB2X1 cells:        1
+ABC RESULTS:           AOI31X1 cells:       22
+ABC RESULTS:          NAND2BX1 cells:       15
+ABC RESULTS:           NAND2X1 cells:       10
+ABC RESULTS:          NAND3BX1 cells:        2
+ABC RESULTS:           NAND3X1 cells:        3
+ABC RESULTS:         NAND4BBX1 cells:       26
+ABC RESULTS:           NAND4X2 cells:        1
+ABC RESULTS:           NOR2BX1 cells:       18
+ABC RESULTS:            NOR2X1 cells:       11
+ABC RESULTS:            NOR3X1 cells:        5
+ABC RESULTS:          NOR4BBX1 cells:       26
+ABC RESULTS:           OA211X1 cells:       12
+ABC RESULTS:            OA21X2 cells:        5
+ABC RESULTS:          OAI211X1 cells:        5
+ABC RESULTS:           OAI21X1 cells:        4
+ABC RESULTS:         OAI2B2BX1 cells:       28
+ABC RESULTS:           OAI31X1 cells:        9
+ABC RESULTS:         OAOI211X1 cells:       17
+ABC RESULTS:             OR2X1 cells:        4
+ABC RESULTS:             OR3X1 cells:        2
+ABC RESULTS:           XNOR2X1 cells:       13
+ABC RESULTS:            XOR2X1 cells:       14
+ABC RESULTS:            XOR3X1 cells:        1
+ABC RESULTS:        internal signals:     1041
+ABC RESULTS:           input signals:       99
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 970 unused wires.
+
+7. Printing statistics.
+
+=== cve2_rns_checker ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      358        - wires
+      581        - wire bits
+       11        - public wires
+      234        - public wire bits
+        5        - ports
+      133        - port bits
+      348 3.51E+03 cells
+       13   91.728   AND2X1
+        1    8.467   AND3BX1
+        1    8.467   AND3X1
+        1    9.878   AND4X1
+       15  148.176   AO211X1
+        3   29.635   AO21X2
+        1   12.701   AO22X1
+        6   67.738   AO31X1
+       14  138.298   AOAI211X1
+        5   42.336   AOI211X1
+        4   33.869   AOI21BX1
+        5    35.28   AOI21X1
+        1    9.878   AOI22X1
+        2   16.934   AOI2B1X1
+       22  310.464   AOI2B2BX1
+        1   12.701   AOI2BB2X1
+       22  186.278   AOI31X1
+       15   105.84   NAND2BX1
+       10   56.448   NAND2X1
+        2   19.757   NAND3BX1
+        3   21.168   NAND3X1
+       26  366.912   NAND4BBX1
+        1    9.878   NAND4X2
+       18  127.008   NOR2BX1
+       11   62.093   NOR2X1
+        5    35.28   NOR3X1
+       26  330.221   NOR4BBX1
+       12  118.541   OA211X1
+        5   42.336   OA21X2
+        5   42.336   OAI211X1
+        4   28.224   OAI21X1
+       28  395.136   OAI2B2BX1
+        9   88.906   OAI31X1
+       17  167.933   OAOI211X1
+        4   28.224   OR2X1
+        2   16.934   OR3X1
+       13  128.419   XNOR2X1
+       14  138.298   XOR2X1
+        1   21.168   XOR3X1
+
+   Chip area for module '\cve2_rns_checker': 3513.888000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+8. Executing Verilog backend.
+
+8.1. Executing BMUXMAP pass.
+
+8.2. Executing DEMUXMAP pass.
+Dumping module `\cve2_rns_checker'.
+
+End of script. Logfile hash: f3d9c50fb7, time: 0.78s, user: 0.50s, system: 0.13s, MEM: 77.95 MB peak
+Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 24% 1x abc (0 sec), 12% 19x opt_expr (0 sec), ...

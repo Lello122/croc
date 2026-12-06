@@ -1,0 +1,238 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `rns_analysis/synth/merge.ys' --
+
+1. Executing Liberty frontend: ihp13/pdk/lib/ez130_8t_tt_1p20v_25c.lib
+Imported 214 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: rns_analysis/netlists/alu_bb_ez130.v
+Parsing Verilog input from `rns_analysis/netlists/alu_bb_ez130.v' to AST representation.
+Generating RTLIL representation for module `\cve2_alu'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rns_analysis/netlists/checker_ez130.v
+Parsing Verilog input from `rns_analysis/netlists/checker_ez130.v' to AST representation.
+Generating RTLIL representation for module `\cve2_rns_checker'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \cve2_alu
+Used module:     \cve2_rns_checker
+
+4.2. Analyzing design hierarchy..
+Top module:  \cve2_alu
+Used module:     \cve2_rns_checker
+Removed 0 unused modules.
+
+5. Printing statistics.
+
+=== cve2_rns_checker ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      358        - wires
+      581        - wire bits
+      358        - public wires
+      581        - public wire bits
+        5        - ports
+      133        - port bits
+      348 3.51E+03 cells
+       13   91.728   AND2X1
+        1    8.467   AND3BX1
+        1    8.467   AND3X1
+        1    9.878   AND4X1
+       15  148.176   AO211X1
+        3   29.635   AO21X2
+        1   12.701   AO22X1
+        6   67.738   AO31X1
+       14  138.298   AOAI211X1
+        5   42.336   AOI211X1
+        4   33.869   AOI21BX1
+        5    35.28   AOI21X1
+        1    9.878   AOI22X1
+        2   16.934   AOI2B1X1
+       22  310.464   AOI2B2BX1
+        1   12.701   AOI2BB2X1
+       22  186.278   AOI31X1
+       15   105.84   NAND2BX1
+       10   56.448   NAND2X1
+        2   19.757   NAND3BX1
+        3   21.168   NAND3X1
+       26  366.912   NAND4BBX1
+        1    9.878   NAND4X2
+       18  127.008   NOR2BX1
+       11   62.093   NOR2X1
+        5    35.28   NOR3X1
+       26  330.221   NOR4BBX1
+       12  118.541   OA211X1
+        5   42.336   OA21X2
+        5   42.336   OAI211X1
+        4   28.224   OAI21X1
+       28  395.136   OAI2B2BX1
+        9   88.906   OAI31X1
+       17  167.933   OAOI211X1
+        4   28.224   OR2X1
+        2   16.934   OR3X1
+       13  128.419   XNOR2X1
+       14  138.298   XOR2X1
+        1   21.168   XOR3X1
+
+   Chip area for module '\cve2_rns_checker': 3513.888000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== cve2_alu ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      752        - wires
+     1972        - wire bits
+      752        - public wires
+     1972        - public wire bits
+       16        - ports
+      370        - port bits
+      827 6.76E+03 cells
+        3   21.168   AND2X1
+        1    8.467   AND3BX1
+        2   16.934   AND3X1
+        4   39.514   AND4X1
+        2   19.757   AO211X1
+        9   88.906   AO21X2
+        2   25.402   AO22X1
+        5   49.392   AOAI211X1
+       13  110.074   AOI211X1
+        7    59.27   AOI21BX1
+       39  275.184   AOI21X1
+       52  513.677   AOI221X1
+        1    9.878   AOI22X1
+        8   67.738   AOI2B1X1
+        8   67.738   AOI31X1
+       85  359.856   INVX1
+        1    9.878   MIN3X1
+        6   76.205   MUX2X1
+      152 1.72E+03   MUXI2X1
+       12   84.672   NAND2BX1
+      106  598.349   NAND2X1
+        6   42.336   NAND3X1
+        4   39.514   NAND4X2
+       12   84.672   NOR2BX1
+       72  406.426   NOR2X1
+        2   16.934   NOR3BX1
+        4   28.224   NOR3X1
+        1   12.701   NOR4BBX1
+        1    11.29   NOR4BX1
+        5   49.392   NOR4X1
+        2   19.757   OA211X1
+        6   50.803   OA21X2
+       16  135.475   OAI211X1
+       50    352.8   OAI21X1
+       23  259.661   OAI221X1
+        6    59.27   OAI31X1
+       19   187.69   OAOI211X1
+        2   14.112   OR2X1
+        2   16.934   OR3BX1
+        1    8.467   OR3X1
+       52  513.677   XNOR2X1
+       23  227.203   XOR2X1
+        1        - submodules
+        1        -   cve2_rns_checker
+
+   Chip area for module '\cve2_alu': 6755.414400
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+     1175 1.03E+04 cve2_alu
+      348 3.51E+03 cve2_rns_checker
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+     1110        - wires
+     2553        - wire bits
+     1110        - public wires
+     2553        - public wire bits
+       21        - ports
+      503        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+     1175 1.03E+04 cells
+       16  112.896   AND2X1
+        2   16.934   AND3BX1
+        3   25.402   AND3X1
+        5   49.392   AND4X1
+       17  167.933   AO211X1
+       12  118.541   AO21X2
+        3   38.102   AO22X1
+        6   67.738   AO31X1
+       19   187.69   AOAI211X1
+       18   152.41   AOI211X1
+       11   93.139   AOI21BX1
+       44  310.464   AOI21X1
+       52  513.677   AOI221X1
+        2   19.757   AOI22X1
+       10   84.672   AOI2B1X1
+       22  310.464   AOI2B2BX1
+        1   12.701   AOI2BB2X1
+       30  254.016   AOI31X1
+       85  359.856   INVX1
+        1    9.878   MIN3X1
+        6   76.205   MUX2X1
+      152 1.72E+03   MUXI2X1
+       27  190.512   NAND2BX1
+      116  654.797   NAND2X1
+        2   19.757   NAND3BX1
+        9   63.504   NAND3X1
+       26  366.912   NAND4BBX1
+        5   49.392   NAND4X2
+       30   211.68   NOR2BX1
+       83  468.518   NOR2X1
+        2   16.934   NOR3BX1
+        9   63.504   NOR3X1
+       27  342.922   NOR4BBX1
+        1    11.29   NOR4BX1
+        5   49.392   NOR4X1
+       14  138.298   OA211X1
+       11   93.139   OA21X2
+       21  177.811   OAI211X1
+       54  381.024   OAI21X1
+       23  259.661   OAI221X1
+       28  395.136   OAI2B2BX1
+       15  148.176   OAI31X1
+       36  355.622   OAOI211X1
+        6   42.336   OR2X1
+        2   16.934   OR3BX1
+        3   25.402   OR3X1
+       65  642.096   XNOR2X1
+       37  365.501   XOR2X1
+        1   21.168   XOR3X1
+        1 3.51E+03 submodules
+        1 3.51E+03   cve2_rns_checker
+
+   Chip area for top module '\cve2_alu': 10269.302400
+     of which used for sequential elements: 0.000000 (0.00%)
+
+6. Executing Verilog backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Dumping module `\cve2_alu'.
+Dumping module `\cve2_rns_checker'.
+
+End of script. Logfile hash: 8d2ad8f61e, time: 0.21s, user: 0.19s, system: 0.03s, MEM: 63.87 MB peak
+Yosys 0.69 (git sha1 9f75ca1f9, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 49% 3x read_verilog (0 sec), 24% 2x read_liberty (0 sec), ...
